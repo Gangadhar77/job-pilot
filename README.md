@@ -3,6 +3,10 @@
 > Resume tailoring + job discovery + auto-tracking + interview prep — all in one tool.
 
 ---
+## Contact Info
+
+- Name: Gangadhar Sanniboyina(ghani)
+- Gmail: gangadharsanniboyina@gmail.com
 
 ## 🗂️ Project Structure
 
@@ -195,3 +199,9 @@ GET  /api/interview/{application_id}
 | Supabase | Free tier |
 | Extracta.ai | Free (50 pages) |
 | **Total** | **~$0–5/month** |
+
+
+## Contact Info
+
+- Name: Gangadhar Sanniboyina(ghani)
+- Gmail: gangadharsanniboyina@gmail.com
